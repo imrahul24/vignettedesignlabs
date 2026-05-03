@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(tree \"c:\\\\Users\\\\Rahul Yadav\\\\Desktop\\\\Rahul Owns\\\\Vignettedesignlabs\\\\vdl-studio\\\\public\" -L 2)",
+      "PowerShell($?)"
+    ]
+  }
+}
